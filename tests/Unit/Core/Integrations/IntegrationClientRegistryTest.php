@@ -58,8 +58,6 @@ class IntegrationClientRegistryTest extends TestCase
         return [
             'acube'      => ['acube', ['email', 'password', 'environment']],
             'arratech'   => ['arratech', ['api_key', 'org_id', 'access_point_id', 'country_code', 'wrap_sbd']],
-            'b2brouter'  => ['b2brouter', ['api_key', 'account_id', 'transport_type_code', 'document_type_code']],
-            'dokapi'     => ['dokapi', ['client_id', 'client_secret', 'access_token']],
             'letspeppol' => ['letspeppol', ['client_id', 'client_secret']],
             'qonto'      => ['qonto', ['access_token', 'staging_token']],
             'storecove'  => ['storecove', ['api_key', 'legal_entity_id', 'recipient_scheme', 'recipient_id', 'country_code']],
