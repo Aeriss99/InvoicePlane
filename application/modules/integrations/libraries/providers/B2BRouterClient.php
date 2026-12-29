@@ -70,41 +70,6 @@ class B2BRouterClient implements IntegrationClientInterface
                 'label'    => 'account_id',
                 'required' => true,
             ],
-            'api_base_url' => [
-                'type'     => 'url',
-                'label'    => 'api_base_url',
-                'required' => true,
-            ],
-            'api_version' => [
-                'type'     => 'text',
-                'label'    => 'api_version',
-                'required' => true,
-            ],
-            'import_endpoint' => [
-                'type'     => 'path',
-                'label'    => 'import_endpoint',
-                'required' => true,
-            ],
-            'invoice_status_endpoint' => [
-                'type'     => 'path',
-                'label'    => 'invoice_status_endpoint',
-                'required' => true,
-            ],
-            'incoming_invoices_endpoint' => [
-                'type'     => 'path',
-                'label'    => 'incoming_invoices_endpoint',
-                'required' => true,
-            ],
-            'incoming_document_endpoint' => [
-                'type'     => 'path',
-                'label'    => 'incoming_document_endpoint',
-                'required' => true,
-            ],
-            'events_endpoint' => [
-                'type'     => 'path',
-                'label'    => 'events_endpoint',
-                'required' => true,
-            ],
             'transport_type_code' => [
                 'type'     => 'text',
                 'label'    => 'transport_type_code',

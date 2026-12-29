@@ -5,6 +5,7 @@ namespace Tests\Unit\Core\Integrations;
 use IntegrationClientInterface;
 use IntegrationClientRegistry;
 use LetsPeppolClient;
+use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\Attributes\Group;
 use PHPUnit\Framework\Attributes\Test;
 use PHPUnit\Framework\TestCase;
@@ -49,6 +50,43 @@ class IntegrationClientRegistryTest extends TestCase
         };
 
         $this->registry = new IntegrationClientRegistry();
+    }
+
+    /** @return array<string, array{string, list<string>}> */
+    public static function settingsFormFields(): array
+    {
+        return [
+            'acube'      => ['acube', ['email', 'password', 'environment']],
+            'arratech'   => ['arratech', ['api_key', 'org_id', 'access_point_id', 'country_code', 'wrap_sbd']],
+            'b2brouter'  => ['b2brouter', ['api_key', 'account_id', 'transport_type_code', 'document_type_code']],
+            'dokapi'     => ['dokapi', ['client_id', 'client_secret', 'access_token']],
+            'letspeppol' => ['letspeppol', ['client_id', 'client_secret']],
+            'qonto'      => ['qonto', ['access_token', 'staging_token']],
+            'storecove'  => ['storecove', ['api_key', 'legal_entity_id', 'recipient_scheme', 'recipient_id', 'country_code']],
+            'superpdp'   => ['superpdp', ['client_id', 'client_secret', 'disable_pre_check']],
+        ];
+    }
+
+    /** @param list<string> $fields */
+    #[Test]
+    #[DataProvider('settingsFormFields')]
+    public function it_asks_for_credentials_and_options_but_never_for_api_urls(string $code, array $fields): void
+    {
+        /* Act */
+        $schema = $this->registry->getSettingsDefinition($code)['schema'];
+
+        /* Assert */
+        self::assertSame($fields, array_keys($schema));
+    }
+
+    #[Test]
+    public function it_lists_the_form_fields_of_every_bundled_provider(): void
+    {
+        $covered = array_keys(self::settingsFormFields());
+        $bundled = array_keys($this->registry->all());
+        sort($bundled);
+
+        self::assertSame($bundled, $covered, 'Add a new provider to settingsFormFields().');
     }
 
     #[Test]

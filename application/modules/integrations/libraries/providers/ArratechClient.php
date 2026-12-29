@@ -75,36 +75,6 @@ class ArratechClient implements IntegrationClientInterface
                 'label'    => 'access_point_id',
                 'required' => true,
             ],
-            'api_base_url' => [
-                'type'     => 'url',
-                'label'    => 'api_base_url',
-                'required' => true,
-            ],
-            'outgoing_endpoint' => [
-                'type'     => 'path',
-                'label'    => 'outgoing_endpoint',
-                'required' => true,
-            ],
-            'outgoing_status_endpoint' => [
-                'type'     => 'path',
-                'label'    => 'outgoing_status_endpoint',
-                'required' => true,
-            ],
-            'incoming_endpoint' => [
-                'type'     => 'path',
-                'label'    => 'incoming_endpoint',
-                'required' => true,
-            ],
-            'incoming_document_endpoint' => [
-                'type'     => 'path',
-                'label'    => 'incoming_document_endpoint',
-                'required' => true,
-            ],
-            'events_endpoint' => [
-                'type'     => 'path',
-                'label'    => 'events_endpoint',
-                'required' => true,
-            ],
             'country_code' => [
                 'type'     => 'text',
                 'label'    => 'country_code',

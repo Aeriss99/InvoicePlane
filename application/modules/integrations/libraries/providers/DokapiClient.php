@@ -80,46 +80,6 @@ class DokapiClient implements IntegrationClientInterface
                 'label'     => 'access_token_optional',
                 'sensitive' => true,
             ],
-            'api_base_url' => [
-                'type'     => 'url',
-                'label'    => 'api_base_url',
-                'required' => true,
-            ],
-            'token_url' => [
-                'type'     => 'url',
-                'label'    => 'token_url',
-                'required' => true,
-            ],
-            'outgoing_endpoint' => [
-                'type'     => 'path',
-                'label'    => 'outgoing_endpoint',
-                'required' => true,
-            ],
-            'outgoing_status_endpoint' => [
-                'type'     => 'path',
-                'label'    => 'outgoing_status_endpoint',
-                'required' => true,
-            ],
-            'incoming_endpoint' => [
-                'type'     => 'path',
-                'label'    => 'incoming_endpoint',
-                'required' => true,
-            ],
-            'incoming_document_endpoint' => [
-                'type'     => 'path',
-                'label'    => 'incoming_document_endpoint',
-                'required' => true,
-            ],
-            'document_field' => [
-                'type'     => 'text',
-                'label'    => 'document_field',
-                'required' => true,
-            ],
-            'metadata_field' => [
-                'type'     => 'text',
-                'label'    => 'metadata_field',
-                'required' => true,
-            ],
         ];
     }
 

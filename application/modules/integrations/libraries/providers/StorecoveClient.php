@@ -58,16 +58,11 @@ class StorecoveClient implements IntegrationClientInterface
     public static function settingsSchema(): array
     {
         return [
-            'api_key'                       => ['type' => 'password', 'label' => 'api_key', 'required' => true, 'sensitive' => true],
-            'legal_entity_id'               => ['type' => 'text', 'label' => 'legal_entity_id', 'required' => true],
-            'api_base_url'                  => ['type' => 'url', 'label' => 'api_base_url', 'required' => true],
-            'document_submissions_endpoint' => ['type' => 'path', 'label' => 'document_submissions_endpoint', 'required' => true],
-            'evidence_endpoint'             => ['type' => 'path', 'label' => 'evidence_endpoint', 'required' => true],
-            'webhook_endpoint'              => ['type' => 'path', 'label' => 'webhook_endpoint', 'required' => true],
-            'received_document_endpoint'    => ['type' => 'path', 'label' => 'received_document_endpoint', 'required' => true],
-            'recipient_scheme'              => ['type' => 'text', 'label' => 'recipient_scheme'],
-            'recipient_id'                  => ['type' => 'text', 'label' => 'recipient_id'],
-            'country_code'                  => ['type' => 'text', 'label' => 'country_code', 'required' => true],
+            'api_key'          => ['type' => 'password', 'label' => 'api_key', 'required' => true, 'sensitive' => true],
+            'legal_entity_id'  => ['type' => 'text', 'label' => 'legal_entity_id', 'required' => true],
+            'recipient_scheme' => ['type' => 'text', 'label' => 'recipient_scheme'],
+            'recipient_id'     => ['type' => 'text', 'label' => 'recipient_id'],
+            'country_code'     => ['type' => 'text', 'label' => 'country_code', 'required' => true],
         ];
     }
 

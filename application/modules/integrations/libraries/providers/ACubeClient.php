@@ -76,31 +76,6 @@ class ACubeClient implements IntegrationClientInterface
                     'production' => 'Production',
                 ],
             ],
-            'token_url' => [
-                'type'     => 'url',
-                'label'    => 'token_url',
-                'required' => true,
-            ],
-            'api_base_url' => [
-                'type'        => 'url',
-                'label'       => 'api_base_url',
-                'placeholder' => 'Leave empty to use the selected environment',
-            ],
-            'invoices_endpoint' => [
-                'type'     => 'path',
-                'label'    => 'invoices_endpoint',
-                'required' => true,
-            ],
-            'invoice_status_endpoint' => [
-                'type'     => 'path',
-                'label'    => 'invoice_status_endpoint',
-                'required' => true,
-            ],
-            'invoice_document_endpoint' => [
-                'type'     => 'path',
-                'label'    => 'invoice_document_endpoint',
-                'required' => true,
-            ],
         ];
     }
 
