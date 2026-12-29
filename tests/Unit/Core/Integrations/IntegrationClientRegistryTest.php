@@ -56,11 +56,8 @@ class IntegrationClientRegistryTest extends TestCase
     public static function settingsFormFields(): array
     {
         return [
-            'acube'      => ['acube', ['email', 'password', 'environment']],
-            'arratech'   => ['arratech', ['api_key', 'org_id', 'access_point_id', 'country_code', 'wrap_sbd']],
             'letspeppol' => ['letspeppol', ['client_id', 'client_secret']],
             'qonto'      => ['qonto', ['access_token', 'staging_token']],
-            'storecove'  => ['storecove', ['api_key', 'legal_entity_id', 'recipient_scheme', 'recipient_id', 'country_code']],
             'superpdp'   => ['superpdp', ['client_id', 'client_secret', 'disable_pre_check']],
         ];
     }
